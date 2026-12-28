@@ -11,21 +11,21 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "An up-to-date list is available on Google Scholar",
+          description: "14 research publications, posters, and technical reports · 660+ citations (h-index 13) on Google Scholar.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-patents",
           title: "Patents",
-          description: "Granted US patents on distributed edge AI workload scheduling and sensor telemetry systems.",
+          description: "Granted US patents on distributed edge-AI workload scheduling and IoT sensor fault analytics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/patents/";
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Curriculum Vitae &amp; technical background. Download the PDF version using the icon on the right.",
+          description: "Technical background, production systems experience, education, and selected research.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -75,49 +75,7 @@ ninja.data = [{
           section: "Projects",},{id: "projects-aws-official-launch-architected-and-introduced-generative-ai-troubleshooting-for-apache-spark-in-aws-glue-amazon-q",
           title: 'AWS Official Launch: Architected and introduced Generative AI troubleshooting for Apache Spark in...',
           description: "",
-          section: "Projects",},{id: "projects-google-cloud-tech-impact-award-2026-recognized-for-tpu-v7-ironwood-microbenchmarking-collective-communication-scaling-recipes-and-day-1-llm-enablement-llama-3-deepseek",
-          title: 'Google Cloud Tech Impact Award (2026): Recognized for TPU v7 (Ironwood) microbenchmarking, collective...',
+          section: "Projects",},{id: "projects-google-cloud-tech-impact-award-2026-recognized-for-tpu-v7-ironwood-collective-communication-microbenchmarking-multi-slice-scaling-analyses-and-day-1-open-weight-llm-enablement-llama-3-deepseek",
+          title: 'Google Cloud Tech Impact Award (2026): Recognized for TPU v7 (Ironwood) collective communication...',
           description: "",
-          section: "Projects",},{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%72%61%68%75%6C%61%6E%61%6E%64%73%68%61%72%6D%61@%67%6D%61%69%6C.%63%6F%6D", "_blank");
-        },
-      },{
-        id: 'social-github',
-        title: 'GitHub',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://github.com/rahul-anand", "_blank");
-        },
-      },{
-        id: 'social-linkedin',
-        title: 'LinkedIn',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.linkedin.com/in/rahulanandsharma", "_blank");
-        },
-      },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=gQBsCpsAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-x',
-        title: 'X',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://twitter.com/rahul_ans", "_blank");
-        },
-      },{
-        id: 'social-work',
-        title: 'Work',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/rahulanand_resume.pdf", "_blank");
-        },
-      },];
+          section: "Projects",},];
