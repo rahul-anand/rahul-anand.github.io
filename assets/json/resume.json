@@ -6,7 +6,7 @@
     "email": "rahulanandsharma@gmail.com",
     "phone": "",
     "url": "https://rahul-anand.github.io",
-    "summary": "ML Systems Engineer and Researcher specializing in LLM serving architecture, hardware-software co-design, and distributed accelerator infrastructure (TPUs & GPUs). Ph.D. in ECE from Carnegie Mellon University with 14 publications (660+ citations, h-index 13) across SIGCOMM, USENIX Security, CoNEXT, and IPSN, plus 2 granted US patents. Track record of building high-impact AI and distributed systems across Google Cloud, AWS, and Microsoft Research.",
+    "summary": "ML Systems Engineer and Researcher specializing in LLM serving architecture, encrypted 800G RDMA KV-cache transport, kernel/compiler co-design, and distributed accelerator systems (TPU v7 Ironwood, NVIDIA H200/B300). Ph.D. in ECE from Carnegie Mellon University with 14 publications (660+ citations, h-index 13) across SIGCOMM, USENIX Security, CoNEXT, and IPSN, plus 2 granted US patents. Track record of building high-impact AI and distributed systems across Google Cloud, AWS, and Microsoft Research.",
     "location": {
       "address": "",
       "postalCode": "94043",
@@ -40,12 +40,12 @@
       "url": "https://cloud.google.com/",
       "startDate": "2025-08-01",
       "endDate": "",
-      "summary": "LLM inference optimization, Sovereign Cloud disaggregated serving, and TPU v7 (Ironwood) collective scaling.",
+      "summary": "Long-context disaggregated LLM serving, encrypted 800G RDMA, GPU/XLA kernel optimization, and TPU v7 (Ironwood) collective scaling.",
       "highlights": [
-        "Gemini Serving & Runtime Optimization: Driving cross-stack inference optimization for Gemini models across GPU and TPU fleets, targeting XLA/compiler runtime efficiency, KV-cache memory utilization, and end-to-end TTFT/TPOT latency.",
-        "Sovereign Cloud Disaggregated Serving (GDC): Designed prefill/decode disaggregated serving architectures for Gemini on Google Distributed Cloud, addressing strict air-gapped memory isolation and control-plane constraints.",
-        "TPU v7 (Ironwood) Architecture & Interconnect Scaling: Built collective communication microbenchmarks (AllReduce, AllGather, AllToAll) and multi-slice scaling analyses to characterize ICI/DCN interconnect behavior across large-scale topologies.",
-        "Day-1 Frontier Model Enablement (Google Cloud Tech Impact Award, 2026): Built automated performance regression pipelines and led XLA/JAX optimizations for open-weight frontier LLMs (Llama 3, DeepSeek) to land Day-1 hardware enablement."
+        "Encrypted 800G RDMA & 1M-Context Disaggregated Serving: Architected prefill/decode disaggregated serving and multi-rail 800G RDMA KV-cache transport (TLS 1.3 mTLS / ConnectX-8 IPsec offload) for air-gapped Sovereign Cloud (GDC) deployments—achieving 95.9% line efficiency (767 Gbps), accelerating 1M-token KV transfer 3.9–8.1x (315 ms), cutting TTFT 38%, and delivering >2x throughput (+107–138%).",
+        "Multi-Turn Serving & Prefix Caching Architecture: Designed a novel decode-side multi-turn prefill scheduling architecture delivering 9–11x faster Turn-2 TTFT across production serving engines (including vLLM and TPU stacks); scaled two-tier L1/L2 prefix caching to cut multi-turn prefill compute 60–80% and 32K TTFT 52.5%.",
+        "GPU Kernel Optimization, Multimodal RAG & B300/H200 Bring-Up: Eliminated a 78% INT8 dequantization bottleneck with Hopper fused kernels and dynamic batching—boosting H200 multimodal ingestion 8.8–9.8x and reducing GPU fleet footprint 72–85% under power-capped air-gapped constraints; led Day-1 NVIDIA B300 bring-up (up to 33% lower TTFT / 25% faster decode), offloaded audio tokenization to GPUs (72x speedup; upload latency 99.8s to 16.05s), and scaled embedding throughput 10x (2 hrs to 15 min).",
+        "TPU v7 (Ironwood) Scaling & Cold-Start Optimization (Google Cloud Tech Impact Award & SVP Recognition, 2026): Led collective communication microbenchmarking, Day-1 open-weight LLM enablement (Llama 3, DeepSeek), and open-source benchmarking (AI-Hypercomputer/accelerator-microbenchmarks) for TPU v7 GA; prototyped NVMe artifact caching cutting XLA compile latency to 0.8s and halving encrypted pod cold-start times (21 min to 10.3 min)."
       ]
     },
     {
@@ -120,29 +120,32 @@
   ],
   "skills": [
     {
-      "name": "LLM Serving & Distributed Systems",
+      "name": "LLM Serving & Interconnects",
       "level": "Expert",
       "icon": "fa-solid fa-server",
       "keywords": [
         "Disaggregated Serving (Prefill/Decode)",
-        "KV-Cache Optimization",
+        "800G RDMA / ConnectX-8 / TLS 1.3 mTLS",
+        "L1/L2 Prefix Caching & KV-Cache Optimization",
+        "vLLM",
+        "SGLang",
         "Model Parallelism (TP/PP/EP)",
         "Collective Communication (AllReduce/AllGather/AllToAll, ICI/DCN)",
-        "Distributed Inference & Scheduling",
-        "Active Cloud Network Verification"
+        "Multimodal RAG & GPU Tokenization"
       ]
     },
     {
-      "name": "Frameworks, Compilers & Languages",
+      "name": "Compilers, Kernels & Languages",
       "level": "Expert",
       "icon": "fa-solid fa-microchip",
       "keywords": [
         "JAX",
         "XLA / HLO",
         "PyTorch",
+        "Hopper Fused Kernels & INT8 Quantization",
+        "CUDA",
         "C++",
         "Python",
-        "CUDA",
         "SQL",
         "Bash"
       ]
@@ -153,8 +156,9 @@
       "icon": "fa-solid fa-cloud",
       "keywords": [
         "Google Cloud TPU (v4/v5p/v7 Ironwood)",
-        "NVIDIA GPU Clusters",
-        "Google Distributed Cloud (GDC)",
+        "NVIDIA Hopper & Blackwell GPUs (H200, B300)",
+        "Google Distributed Cloud (GDC / Air-Gapped)",
+        "NVMe Compile Caching",
         "AWS (Glue, EMR, VPC)",
         "Apache Spark",
         "Kubernetes",
@@ -164,11 +168,11 @@
   ],
   "awards": [
     {
-      "title": "Google Cloud Tech Impact Award",
+      "title": "Google Cloud Tech Impact Award & Executive Spot Recognition",
       "date": "2026",
       "awarder": "Google Cloud",
-      "url": "https://cloud.google.com/",
-      "summary": "Recognized for TPU v7 (Ironwood) collective communication microbenchmarking, multi-slice scaling analyses, and Day-1 open-weight LLM enablement."
+      "url": "https://github.com/AI-Hypercomputer/accelerator-microbenchmarks",
+      "summary": "Recognized with the Cloud Tech Impact Award and SVP/VP technical awards for TPU v7 (Ironwood) GA & open-source microbenchmarks, encrypted 800G RDMA KV transport, and H200/B300 inference acceleration."
     },
     {
       "title": "Microsoft Outstanding Technical Achievement Award",

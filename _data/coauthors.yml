@@ -30,9 +30,7 @@
   - firstname: ["Vineet"]
     url: https://faculty.iiit.ac.in/~vgandhi/
 
-"moon": 
-  - firstname: ["Soo-Jin"]
-    url: https://soojinmoon.com/
+# "moon": expired SSL cert on personal domain (removed dead link)
 
 "manousis": 
   - firstname: ["Antonis"]

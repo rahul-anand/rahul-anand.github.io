@@ -5,7 +5,7 @@
     url: https://link.springer.com/conference/acpr
 
 "SIGCOMM":
-    url: https://sigcomm.org/events/sigcomm-conference
+    url: https://www.sigcomm.org/events/sigcomm-conference
 
 "USENIX Security":
     url: https://www.usenix.org/conferences/byname/108
@@ -36,7 +36,7 @@
     url: https://dl.acm.org/conference/icvgip
 
 "BuildSys":
-    url: http://buildsys.acm.org/
+    url: https://buildsys.acm.org/
 
 "CoNEXT":
     url: https://conferences2.sigcomm.org/co-next/2022/#!/home

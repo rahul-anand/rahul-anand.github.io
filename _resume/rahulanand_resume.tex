@@ -1,6 +1,6 @@
 \documentclass[10pt,letterpaper]{article}
 
-\usepackage[top=0.40in,bottom=0.40in,left=0.48in,right=0.48in]{geometry}
+\usepackage[top=0.38in,bottom=0.38in,left=0.48in,right=0.48in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
@@ -24,21 +24,21 @@
 
 % Crisp section formatting with clean rule clearance
 \titleformat{\section}
-  {\fontsize{9pt}{10.5pt}\selectfont\bfseries\scshape\color{PrimaryInk}}
+  {\fontsize{8.8pt}{10.2pt}\selectfont\bfseries\scshape\color{PrimaryInk}}
   {}{0em}{}
   [\vspace{1.5pt}{\color{RuleGray}\hrule height 0.6pt}]
-\titlespacing*{\section}{0pt}{0.56em}{0.34em}
+\titlespacing*{\section}{0pt}{0.52em}{0.32em}
 
 % Compact bullet list
-\setlist[itemize]{leftmargin=1.15em, itemsep=1.5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize]{leftmargin=1.15em, itemsep=1.35pt, topsep=1.5pt, parsep=0pt, partopsep=0pt}
 
 \newcommand{\roleheader}[4]{%
-  \vspace{0.16em}
+  \vspace{0.14em}
   \begin{tabularx}{\textwidth}{@{}X r@{}}
-    \textbf{\fontsize{9pt}{10.8pt}\selectfont #1} & \textbf{\fontsize{8.2pt}{10pt}\selectfont #2} \\[-0.5pt]
-    \textit{\fontsize{8.2pt}{10pt}\selectfont\color{MutedInk} #3} & \textit{\fontsize{8.2pt}{10pt}\selectfont\color{MutedInk} #4}
+    \textbf{\fontsize{8.9pt}{10.5pt}\selectfont #1} & \textbf{\fontsize{8.1pt}{9.8pt}\selectfont #2} \\[-0.5pt]
+    \textit{\fontsize{8.1pt}{9.8pt}\selectfont\color{MutedInk} #3} & \textit{\fontsize{8.1pt}{9.8pt}\selectfont\color{MutedInk} #4}
   \end{tabularx}
-  \vspace{0.06em}
+  \vspace{0.05em}
 }
 
 \newcommand{\pubitem}[4]{%
@@ -46,13 +46,13 @@
 }
 
 \begin{document}
-\fontsize{8.2pt}{10.2pt}\selectfont
+\fontsize{8.05pt}{9.95pt}\selectfont
 
 % ===== HEADER =====
 \begin{center}
-  {\fontsize{17pt}{20pt}\selectfont\bfseries\color{PrimaryInk} Rahul Anand Sharma}\\[0.22em]
-  {\fontsize{8.7pt}{10.5pt}\selectfont\color{MutedInk} ML Systems Engineer \& Researcher \;$\cdot$\; LLM Serving Architecture \;$\cdot$\; Accelerator Scaling (TPU/GPU) \;$\cdot$\; Distributed Systems}\\[0.26em]
-  {\fontsize{8.1pt}{10pt}\selectfont\color{PrimaryInk}
+  {\fontsize{16.5pt}{19.5pt}\selectfont\bfseries\color{PrimaryInk} Rahul Anand Sharma}\\[0.20em]
+  {\fontsize{8.5pt}{10.2pt}\selectfont\color{MutedInk} ML Systems Engineer \& Researcher \;$\cdot$\; LLM Serving Architecture \;$\cdot$\; 800G RDMA \& Disaggregated Serving \;$\cdot$\; TPU/GPU Scaling}\\[0.24em]
+  {\fontsize{8pt}{9.8pt}\selectfont\color{PrimaryInk}
     Mountain View, CA \;\textbar\;
     \href{mailto:rahulanandsharma@gmail.com}{rahulanandsharma@gmail.com} \;\textbar\;
     \href{https://rahul-anand.github.io}{rahul-anand.github.io} \;\textbar\;
@@ -62,26 +62,26 @@
     412-708-9085
   }
 \end{center}
-\vspace{0.08em}
+\vspace{0.06em}
 
 % ===== EXECUTIVE SUMMARY =====
 \section*{Executive Summary}
-ML Systems Engineer and Researcher specializing in LLM serving architecture, hardware--software co-design, and distributed accelerator systems (TPUs \& GPUs). Ph.D.\ in Electrical \& Computer Engineering from Carnegie Mellon University with 14 publications (660+ citations, h-index 13) across SIGCOMM, USENIX Security, CoNEXT, and IPSN, plus 2 granted US patents. Proven track record of architecting and scaling high-impact AI and distributed systems across \textbf{Google Cloud}, \textbf{AWS}, and \textbf{Microsoft Research}.
+ML Systems Engineer and Researcher specializing in long-context LLM serving architecture, encrypted 800G RDMA KV-cache transport, GPU/XLA kernel optimization, and distributed accelerator systems (TPU v7 Ironwood, NVIDIA H200/B300). Ph.D.\ in Electrical \& Computer Engineering from Carnegie Mellon University with 14 publications (660+ citations, h-index 13) across SIGCOMM, USENIX Security, CoNEXT, and IPSN, plus 2 granted US patents. Track record of high-impact AI infrastructure delivery across \textbf{Google Cloud}, \textbf{AWS}, and \textbf{Microsoft Research}.
 
 % ===== PROFESSIONAL EXPERIENCE =====
 \section*{Professional Experience}
 
 \roleheader{Google Cloud}{Aug.\ 2025 -- Present}{ML Systems Engineer}{Mountain View, CA}
 \begin{itemize}
-  \item \textbf{Gemini Serving \& Runtime Optimization:} Driving cross-stack inference performance optimization for Gemini models across production GPU and TPU fleets, targeting XLA/compiler runtime efficiency, KV-cache memory utilization, and end-to-end TTFT/TPOT latency.
-  \item \textbf{Sovereign Cloud Disaggregated Serving (GDC):} Designed prefill/decode disaggregated serving architectures for Gemini on Google Distributed Cloud, navigating strict air-gapped memory isolation and control-plane constraints.
-  \item \textbf{TPU v7 (Ironwood) Architecture \& Interconnect Scaling:} Built collective communication microbenchmarks (\texttt{AllReduce}, \texttt{AllGather}, \texttt{AllToAll}) and multi-slice scaling analyses to characterize ICI/DCN interconnect behavior across large-scale accelerator topologies.
-  \item \textbf{Day-1 Frontier Model Enablement (\textit{Google Cloud Tech Impact Award, 2026}):} Built automated performance regression pipelines and led XLA/JAX optimizations for open-weight frontier LLMs (Llama 3, DeepSeek) to land Day-1 hardware enablement.
+  \item \textbf{Encrypted 800G RDMA \& 1M-Context Disaggregated Serving:} Architected prefill/decode disaggregated serving and multi-rail 800G RDMA KV-cache transport (TLS 1.3 mTLS / ConnectX-8 IPsec offload) for air-gapped Sovereign Cloud (GDC) deployments---achieving \textbf{95.9\% line efficiency (767 Gbps)}, accelerating 1M-token KV transfer \textbf{3.9--8.1$\times$} (315 ms), cutting TTFT \textbf{38\%}, and delivering \textbf{$>$2$\times$ throughput (+107--138\%)}.
+  \item \textbf{Multi-Turn Serving \& Prefix Caching Architecture:} Designed a novel decode-side multi-turn prefill scheduling architecture delivering \textbf{9--11$\times$ faster Turn-2 TTFT} across production serving engines (including vLLM and TPU stacks); scaled two-tier L1/L2 prefix caching to cut multi-turn prefill compute \textbf{60--80\%} and 32K TTFT \textbf{52.5\%}.
+  \item \textbf{GPU Kernel Optimization, Multimodal RAG \& B300/H200 Bring-Up:} Eliminated a \textbf{78\% INT8 dequantization bottleneck} with Hopper fused kernels and dynamic batching---boosting H200 multimodal ingestion \textbf{8.8--9.8$\times$} and cutting GPU fleet footprint \textbf{72--85\%} under power-capped air-gapped constraints; led Day-1 NVIDIA B300 bring-up (up to \textbf{33\% lower TTFT / 25\% faster decode}), offloaded audio tokenization to GPUs (\textbf{72$\times$ speedup}, upload latency 99.8s $\rightarrow$ 16.05s), and scaled embedding throughput \textbf{10$\times$} (2 hrs $\rightarrow$ 15 min).
+  \item \textbf{TPU v7 (Ironwood) Scaling \& Cold-Start Optimization (\textit{Cloud Tech Impact Award \& SVP Recognition, 2026}):} Led collective communication microbenchmarking, Day-1 open-weight LLM enablement (Llama 3, DeepSeek), and open-source benchmarking (\href{https://github.com/AI-Hypercomputer/accelerator-microbenchmarks}{\texttt{accelerator-microbenchmarks}}) for TPU v7 GA; prototyped NVMe artifact caching cutting XLA compile latency to \textbf{0.8s} and halving encrypted pod cold-start times (\textbf{21 min $\rightarrow$ 10.3 min}).
 \end{itemize}
 
 \roleheader{AWS, Amazon}{Jan.\ 2023 -- July 2025}{Applied Scientist}{Palo Alto, CA}
 \begin{itemize}
-  \item \textbf{Hyperscale Spark Auto-Debugging (Amazon Q):} Architected and launched a Generative AI root-cause analysis system for Apache Spark across AWS Glue, Amazon EMR, and internal compute fleets, leveraging LLMs over distributed execution logs and DAG telemetry to reduce customer Mean Time to Resolution (MTTR) from days to minutes.
+  \item \textbf{Hyperscale Spark Auto-Debugging (Amazon Q):} Architected and launched a Generative AI root-cause analysis system for Apache Spark across AWS Glue, Amazon EMR, and internal compute fleets, leveraging LLMs over distributed execution logs and DAG telemetry to reduce customer Mean Time to Resolution (MTTR) from \textbf{days to minutes}.
   \item \textbf{Active Cloud Network Security Verification:} Engineered a high-throughput active testing service for AWS network security, injecting synthetic live traffic to validate Network ACLs at scale and eliminating false-positive blindspots inherent to static simulation models.
   \item \textbf{Production Control-Plane Diagnostics:} Designed and shipped real-time failure classification and automated remediation pipelines directly into AWS Glue and Amazon EMR management consoles.
 \end{itemize}
@@ -113,10 +113,10 @@ ML Systems Engineer and Researcher specializing in LLM serving architecture, har
 
 % ===== TECHNICAL EXPERTISE =====
 \section*{Technical Expertise}
-\begin{tabularx}{\textwidth}{@{}p{2.1in} >{\RaggedRight\arraybackslash}X@{}}
-  \textbf{LLM Serving \& Distributed Systems:} & Disaggregated Serving (Prefill/Decode), KV-Cache Optimization, Model Parallelism (TP/PP/EP), Collective Communication (\texttt{AllReduce}/\texttt{AllGather}/\texttt{AllToAll}, ICI/DCN), Distributed Scheduling, Active Cloud Network Verification \\[3pt]
-  \textbf{Frameworks, Compilers \& Languages:} & JAX, XLA / HLO, PyTorch, C++, Python, CUDA, SQL, Bash \\[3pt]
-  \textbf{Accelerators \& Cloud Infrastructure:} & Google Cloud TPU (v4/v5p/v7 Ironwood), NVIDIA GPU Clusters, Google Distributed Cloud (GDC), AWS (Glue, EMR, VPC), Apache Spark, Kubernetes, Ray \\
+\begin{tabularx}{\textwidth}{@{}p{1.98in} >{\RaggedRight\arraybackslash}X@{}}
+  \textbf{LLM Serving \& Interconnects:} & Disaggregated Serving (Prefill/Decode), 800G RDMA / ConnectX-8 / TLS 1.3 mTLS, L1/L2 Prefix Caching \& KV-Cache Optimization, vLLM, SGLang, Model Parallelism (TP/PP/EP), Collective Communication (\texttt{AllReduce}/\texttt{AllGather}/\texttt{AllToAll}, ICI/DCN), Multimodal RAG \& GPU Tokenization \\[2.2pt]
+  \textbf{Compilers, Kernels \& Languages:} & JAX, XLA / HLO, PyTorch, Hopper Fused Kernels \& INT8 Quantization, CUDA, C++, Python, SQL, Bash \\[2.2pt]
+  \textbf{Accelerators \& Cloud Infra:} & Google Cloud TPU (v4/v5p/v7 Ironwood), NVIDIA Hopper \& Blackwell GPUs (H200, B300), Google Distributed Cloud (GDC / Air-Gapped), NVMe Compile Caching, AWS (Glue, EMR, VPC), Apache Spark, Kubernetes, Ray \\
 \end{tabularx}
 
 \newpage
@@ -126,7 +126,7 @@ ML Systems Engineer and Researcher specializing in LLM serving architecture, har
 \begin{itemize}
   \item \textbf{\href{https://patents.google.com/patent/US11327476B2/en}{US Patent 11,327,476} (Granted 2022):} \textit{Sensor Fall-Curve Identification} --- Time-of-flight and RF signal fall-curve analytics for fault isolation in large-scale IoT deployments (productized in Microsoft Azure FarmBeats).
   \item \textbf{\href{https://patents.google.com/patent/US10942767B2/en}{US Patent 10,942,767} (Granted 2021):} \textit{Deep Neural Network Workload Scheduling} --- Distributed scheduling architecture for optimizing deep learning inference workloads across heterogeneous edge and cloud compute under resource constraints.
-  \item \textbf{Google Cloud Tech Impact Award (2026):} Recognized for TPU v7 (Ironwood) collective communication microbenchmarking, multi-slice scaling analyses, and Day-1 open-weight frontier LLM enablement.
+  \item \textbf{Google Cloud Tech Impact Award \& Executive Spot Recognition (2026):} Recognized with the Cloud Tech Impact Award and SVP/VP technical awards for TPU v7 (Ironwood) GA \& open-source microbenchmarks, encrypted 800G RDMA KV transport, and H200/B300 inference acceleration.
   \item \textbf{Microsoft Outstanding Technical Achievement Award (2018):} Awarded for co-designing and engineering FarmBeats, transitioning research into a commercial Microsoft Azure product.
   \item \textbf{Academic Fellowships \& Honors:} CIT Dean's Doctoral Fellowship, Carnegie Mellon University (2018); Dean's List for Academic and Research Excellence, IIIT Hyderabad.
   \item \textbf{Executive \& Media Recognition:} Research featured by \textbf{Bill Gates} (\textit{GatesNotes}), \textbf{Microsoft CEO Satya Nadella} (\textit{Keynote Address}), \textit{Der Spiegel}, \textit{The Washington Post}, \textit{The Register}, and \textit{The Hacker News}.
@@ -135,7 +135,7 @@ ML Systems Engineer and Researcher specializing in LLM serving architecture, har
 % ===== PUBLICATIONS =====
 \section*{Publications (660+ Citations \;$\cdot$\; h-index 13)}
 \textbf{Systems, Networking, Security \& Distributed ML}
-\begin{enumerate}[leftmargin=1.5em, itemsep=2.0pt, topsep=2pt, parsep=0pt]
+\begin{enumerate}[leftmargin=1.5em, itemsep=2.2pt, topsep=2.5pt, parsep=0pt]
   \pubitem{ACM CoNEXT '22}{R.\ A.\ Sharma, I.\ Sabane, M.\ Apostolaki, A.\ Rowe, and V.\ Sekar}{Lumen: A Framework for Developing and Evaluating ML-Based IoT Network Anomaly Detection}{\textit{Proc.\ of ACM CoNEXT}, Rome, Italy, Dec.\ 2022. \href{https://doi.org/10.1145/3555050.3569129}{DOI}\\
   \textit{\color{MutedInk}Impact:} Modular Ray-parallelized suite benchmarking 16 ML-based IDS algorithms across 15 public datasets; synthesized heuristics improve detection precision by 4--27\%.}
 
@@ -163,9 +163,9 @@ ML Systems Engineer and Researcher specializing in LLM serving architecture, har
   \pubitem{arXiv / MSR Tech Report '18}{R.\ A.\ Sharma, N.\ Goyal, M.\ Choudhury, and P.\ Netrapalli}{Learnability of Learned Neural Networks}{\textit{arXiv preprint \href{https://arxiv.org/abs/1806.00997}{arXiv:1806.00997}}, Microsoft Research, 2018.}
 \end{enumerate}
 
-\vspace{0.25em}
+\vspace{0.3em}
 \textbf{Computer Vision \& Video Understanding (Early Research)}
-\begin{enumerate}[leftmargin=1.5em, itemsep=1.7pt, topsep=2pt, parsep=0pt, start=11]
+\begin{enumerate}[leftmargin=1.5em, itemsep=1.9pt, topsep=2pt, parsep=0pt, start=11]
   \pubitem{IEEE WACV '18}{R.\ A.\ Sharma, B.\ Bhat, V.\ Gandhi, and C.\ V.\ Jawahar}{Automated Top View Registration of Broadcast Football Videos}{\textit{IEEE Winter Conference on Applications of Computer Vision (WACV)}, Lake Tahoe, NV, Mar.\ 2018.}
 
   \pubitem{Springer SIVP '17}{R.\ A.\ Sharma, V.\ Gandhi, V.\ Chari, and C.\ V.\ Jawahar}{Automatic Analysis of Broadcast Football Videos Using Contextual Priors}{\textit{Signal, Image and Video Processing}, Vol.\ 11, No.\ 1, pp.\ 171--178, 2017.}
