@@ -75,7 +75,7 @@ ninja.data = [{
           section: "Projects",},{id: "projects-aws-official-launch-architected-and-introduced-generative-ai-troubleshooting-for-apache-spark-in-aws-glue-amazon-q",
           title: 'AWS Official Launch: Architected and introduced Generative AI troubleshooting for Apache Spark in...',
           description: "",
-          section: "Projects",},{id: "projects-google-cloud-tech-impact-award-2026-recognized-for-tpu-v7-ironwood-collective-communication-microbenchmarking-multi-slice-scaling-analyses-and-day-1-open-weight-llm-enablement-llama-3-deepseek",
-          title: 'Google Cloud Tech Impact Award (2026): Recognized for TPU v7 (Ironwood) collective communication...',
+          section: "Projects",},{id: "projects-google-cloud-tech-impact-award-amp-amp-executive-recognition-2026-recognized-for-tpu-v7-ironwood-collective-scaling-open-source-accelerator-microbenchmarks-encrypted-800g-rdma-kv-transport-and-gpu-inference-acceleration",
+          title: 'Google Cloud Tech Impact Award &amp;amp;amp; Executive Recognition (2026): Recognized for TPU v7...',
           description: "",
           section: "Projects",},];
