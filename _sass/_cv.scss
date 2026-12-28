@@ -43,8 +43,12 @@ a.btncv:hover {
  *****************************/
 
 p.location {
-  font-size: 0.7rem;
-  white-space: nowrap;
+  font-size: 0.74rem;
+  color: var(--global-muted-color);
+  white-space: normal;
+  line-height: 1.35;
+  margin-top: 0.35rem;
+  margin-bottom: 0;
 }
 
 i.iconlocation {

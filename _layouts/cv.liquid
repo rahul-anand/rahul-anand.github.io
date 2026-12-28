@@ -4,8 +4,8 @@ layout: default
 {% unless site.data.resume %}
   <div class="post">
     <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
+      <div class="cv-header-row">
+        <h1 class="post-title mb-0">{{ page.title }}</h1>
         {% if page.cv_pdf %}
           <a
             {% if page.cv_pdf contains '://' %}
@@ -15,12 +15,12 @@ layout: default
             {% endif %}
             target="_blank"
             rel="noopener noreferrer"
-            class="float-right"
+            class="btn-cv-pdf"
           >
-            <i class="fa-solid fa-file-pdf"></i>
+            <i class="fa-regular fa-file-pdf"></i> Download PDF Resume
           </a>
         {% endif %}
-      </h1>
+      </div>
       {% if page.description %}
         <p class="post-description">{{ page.description }}</p>
       {% endif %}
@@ -31,7 +31,7 @@ layout: default
         {% for entry in site.data.cv %}
           <a class="anchor" id="{{ entry.title }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
+            <h3 class="card-title">{{ entry.title }}</h3>
             <div>
               {% if entry.type == 'list' %}
                 {% include cv/list.liquid %}
@@ -55,8 +55,8 @@ layout: default
 {% else %}
   <div class="post">
     <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
+      <div class="cv-header-row">
+        <h1 class="post-title mb-0">{{ page.title }}</h1>
         {% if page.cv_pdf %}
           <a
             {% if page.cv_pdf contains '://' %}
@@ -66,12 +66,12 @@ layout: default
             {% endif %}
             target="_blank"
             rel="noopener noreferrer"
-            class="float-right"
+            class="btn-cv-pdf"
           >
-            <i class="fa-solid fa-file-pdf"></i>
+            <i class="fa-regular fa-file-pdf"></i> Download PDF Resume
           </a>
         {% endif %}
-      </h1>
+      </div>
       {% if page.description %}
         <p class="post-description">{{ page.description }}</p>
       {% endif %}
@@ -108,7 +108,7 @@ layout: default
           {% endcase %}
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ section_title }}</h3>
+            <h3 class="card-title">{{ section_title }}</h3>
             <div>
               {% case data[0] %}
                 {% when 'basics' %}
@@ -139,8 +139,6 @@ layout: default
                   {% include resume/certificates.liquid %}
                 {% when 'references' %}
                   {% include resume/references.liquid %}
-                {% else %}
-
               {% endcase %}
             </div>
           </div>

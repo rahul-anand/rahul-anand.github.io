@@ -5,7 +5,7 @@ title: CV
 nav: true
 nav_order: 3
 cv_pdf: rahulanand_resume.pdf
-description: Curriculum Vitae & technical background. Download the PDF version using the icon on the right.
+description: Technical background, production systems experience, education, and selected research.
 toc:
   sidebar: left
 ---

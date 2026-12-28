@@ -2,82 +2,99 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
+  <section class="hero-section">
+    <div class="hero-main">
+      <h1 class="hero-name">
+        {% if site.title == 'blank' %}
+          {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+
+      {% if page.role %}
+        <div class="hero-role">{{ page.role }}</div>
       {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
+      {% if page.focus %}
+        <div class="hero-focus">{{ page.focus }}</div>
+      {% endif %}
 
-  <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
+      <div class="hero-links" aria-label="Primary links">
+        <a href="{{ '/assets/pdf/rahulanand_resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="hero-link-primary">
+          <i class="fa-regular fa-file-pdf"></i> Resume PDF
+        </a>
+        <a href="mailto:rahulanandsharma@gmail.com">
+          <i class="fa-regular fa-envelope"></i> Email
+        </a>
+        <a href="https://scholar.google.com/citations?user=gQBsCpsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+          <i class="ai ai-google-scholar"></i> Scholar
+        </a>
+        <a href="https://github.com/rahul-anand" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/rahulanandsharma" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://x.com/rahul_ans" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-x-twitter"></i> X
+        </a>
       </div>
+
+      <div class="hero-bio">
+        {{ content }}
+      </div>
+    </div>
+
+    {% if page.profile and page.profile.image %}
+      <aside class="hero-portrait-wrap">
+        <img
+          src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}"
+          alt="Rahul Anand Sharma"
+          class="hero-portrait"
+          loading="eager"
+          width="520"
+          height="540"
+        >
+        <div class="hero-portrait-meta">
+          <span><i class="fa-solid fa-location-dot"></i> Mountain View, CA</span>
+        </div>
+      </aside>
     {% endif %}
+  </section>
 
-    <div class="clearfix">{{ content }}</div>
+  {% if page.scope_items %}
+    <section class="section-block" id="systems-scope">
+      <div class="section-heading-row">
+        <h2 class="section-heading">Production Systems &amp; Technical Scope</h2>
+        <a href="{{ '/cv/' | relative_url }}" class="section-sublink">Full CV &rarr;</a>
+      </div>
+      <div class="scope-list">
+        {% for item in page.scope_items %}
+          <div class="scope-item">
+            <div class="scope-item-header">
+              <h3 class="scope-title">{{ item.title }}</h3>
+              <span class="scope-meta">{{ item.meta }}</span>
+            </div>
+            <p class="scope-desc">{{ item.description }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
 
-    <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <hr>
-      <h4 class="mt-3 mb-3">
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Systems Research</a>
-      </h4>
+  {% if page.selected_papers %}
+    <section class="section-block" id="selected-research">
+      <div class="section-heading-row">
+        <h2 class="section-heading">
+          <a href="{{ '/publications/' | relative_url }}">Selected Systems Research</a>
+        </h2>
+        <a href="{{ '/publications/' | relative_url }}" class="section-sublink">All 14 publications (660+ citations) &rarr;</a>
+      </div>
       {% include selected_papers.liquid %}
-    {% endif %}
+    </section>
+  {% endif %}
 
-    <!-- News -->
-    {% if page.announcements and page.announcements.enabled %}
-      <h4>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
-      </h4>
-      {% include news.liquid limit=true %}
-    {% endif %}
-    <hr>
-    {%- include press.liquid %}
-
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h4>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest Posts</a>
-      </h4>
-      {% include latest_posts.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
-    {% endif %}
-
-    {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
-      {% include newsletter.liquid center=true %}
-    {% endif %}
-  </article>
+  <section class="section-block" id="recognition">
+    {% include press.liquid %}
+  </section>
 </div>

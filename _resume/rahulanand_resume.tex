@@ -1,0 +1,188 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[top=0.40in,bottom=0.40in,left=0.48in,right=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage{microtype}
+\usepackage{ragged2e}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[hidelinks,colorlinks=true,urlcolor=AccentBlue,linkcolor=AccentBlue]{hyperref}
+
+\definecolor{PrimaryInk}{HTML}{0F172A}
+\definecolor{MutedInk}{HTML}{475569}
+\definecolor{AccentBlue}{HTML}{1D4ED8}
+\definecolor{RuleGray}{HTML}{CBD5E1}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\color{PrimaryInk}
+
+% Crisp section formatting with clean rule clearance
+\titleformat{\section}
+  {\fontsize{9pt}{10.5pt}\selectfont\bfseries\scshape\color{PrimaryInk}}
+  {}{0em}{}
+  [\vspace{1.5pt}{\color{RuleGray}\hrule height 0.6pt}]
+\titlespacing*{\section}{0pt}{0.56em}{0.34em}
+
+% Compact bullet list
+\setlist[itemize]{leftmargin=1.15em, itemsep=1.5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt}
+
+\newcommand{\roleheader}[4]{%
+  \vspace{0.16em}
+  \begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{\fontsize{9pt}{10.8pt}\selectfont #1} & \textbf{\fontsize{8.2pt}{10pt}\selectfont #2} \\[-0.5pt]
+    \textit{\fontsize{8.2pt}{10pt}\selectfont\color{MutedInk} #3} & \textit{\fontsize{8.2pt}{10pt}\selectfont\color{MutedInk} #4}
+  \end{tabularx}
+  \vspace{0.06em}
+}
+
+\newcommand{\pubitem}[4]{%
+  \item \textbf{[#1]} #2. ``#3.'' #4
+}
+
+\begin{document}
+\fontsize{8.2pt}{10.2pt}\selectfont
+
+% ===== HEADER =====
+\begin{center}
+  {\fontsize{17pt}{20pt}\selectfont\bfseries\color{PrimaryInk} Rahul Anand Sharma}\\[0.22em]
+  {\fontsize{8.7pt}{10.5pt}\selectfont\color{MutedInk} ML Systems Engineer \& Researcher \;$\cdot$\; LLM Serving Architecture \;$\cdot$\; Accelerator Scaling (TPU/GPU) \;$\cdot$\; Distributed Systems}\\[0.26em]
+  {\fontsize{8.1pt}{10pt}\selectfont\color{PrimaryInk}
+    Mountain View, CA \;\textbar\;
+    \href{mailto:rahulanandsharma@gmail.com}{rahulanandsharma@gmail.com} \;\textbar\;
+    \href{https://rahul-anand.github.io}{rahul-anand.github.io} \;\textbar\;
+    \href{https://www.linkedin.com/in/rahulanandsharma}{LinkedIn} \;\textbar\;
+    \href{https://github.com/rahul-anand}{GitHub} \;\textbar\;
+    \href{https://scholar.google.com/citations?user=gQBsCpsAAAAJ}{Google Scholar} \;\textbar\;
+    412-708-9085
+  }
+\end{center}
+\vspace{0.08em}
+
+% ===== EXECUTIVE SUMMARY =====
+\section*{Executive Summary}
+ML Systems Engineer and Researcher specializing in LLM serving architecture, hardware--software co-design, and distributed accelerator systems (TPUs \& GPUs). Ph.D.\ in Electrical \& Computer Engineering from Carnegie Mellon University with 14 publications (660+ citations, h-index 13) across SIGCOMM, USENIX Security, CoNEXT, and IPSN, plus 2 granted US patents. Proven track record of architecting and scaling high-impact AI and distributed systems across \textbf{Google Cloud}, \textbf{AWS}, and \textbf{Microsoft Research}.
+
+% ===== PROFESSIONAL EXPERIENCE =====
+\section*{Professional Experience}
+
+\roleheader{Google Cloud}{Aug.\ 2025 -- Present}{ML Systems Engineer}{Mountain View, CA}
+\begin{itemize}
+  \item \textbf{Gemini Serving \& Runtime Optimization:} Driving cross-stack inference performance optimization for Gemini models across production GPU and TPU fleets, targeting XLA/compiler runtime efficiency, KV-cache memory utilization, and end-to-end TTFT/TPOT latency.
+  \item \textbf{Sovereign Cloud Disaggregated Serving (GDC):} Designed prefill/decode disaggregated serving architectures for Gemini on Google Distributed Cloud, navigating strict air-gapped memory isolation and control-plane constraints.
+  \item \textbf{TPU v7 (Ironwood) Architecture \& Interconnect Scaling:} Built collective communication microbenchmarks (\texttt{AllReduce}, \texttt{AllGather}, \texttt{AllToAll}) and multi-slice scaling analyses to characterize ICI/DCN interconnect behavior across large-scale accelerator topologies.
+  \item \textbf{Day-1 Frontier Model Enablement (\textit{Google Cloud Tech Impact Award, 2026}):} Built automated performance regression pipelines and led XLA/JAX optimizations for open-weight frontier LLMs (Llama 3, DeepSeek) to land Day-1 hardware enablement.
+\end{itemize}
+
+\roleheader{AWS, Amazon}{Jan.\ 2023 -- July 2025}{Applied Scientist}{Palo Alto, CA}
+\begin{itemize}
+  \item \textbf{Hyperscale Spark Auto-Debugging (Amazon Q):} Architected and launched a Generative AI root-cause analysis system for Apache Spark across AWS Glue, Amazon EMR, and internal compute fleets, leveraging LLMs over distributed execution logs and DAG telemetry to reduce customer Mean Time to Resolution (MTTR) from days to minutes.
+  \item \textbf{Active Cloud Network Security Verification:} Engineered a high-throughput active testing service for AWS network security, injecting synthetic live traffic to validate Network ACLs at scale and eliminating false-positive blindspots inherent to static simulation models.
+  \item \textbf{Production Control-Plane Diagnostics:} Designed and shipped real-time failure classification and automated remediation pipelines directly into AWS Glue and Amazon EMR management consoles.
+\end{itemize}
+
+\roleheader{Microsoft Research}{May 2020 -- July 2021}{Research Intern, Networking Research Group}{Redmond, WA}
+\begin{itemize}
+  \item \textbf{Edge-Cloud DNN Offloading Protocols:} Architected low-latency distributed transport and adaptive partitioning protocols for edge-cloud deep learning inference offloading, minimizing tail latency and communication overhead under bandwidth-constrained WAN links.
+\end{itemize}
+
+\roleheader{Microsoft Research}{July 2016 -- July 2018}{Research Fellow, Mobility, Networks \& Systems Group}{Bangalore, India}
+\begin{itemize}
+  \item \textbf{Edge-AI Workload Scheduling (DeepEdge):} Pioneered a distributed edge-AI scheduling architecture optimizing multi-tenant deep learning pipelines under tight compute and bandwidth constraints with graceful degradation (\textit{USENIX NSDI '19 Poster; granted US Patent 10,942,767}).
+  \item \textbf{FarmBeats IoT \& Cloud Platform (\textit{Microsoft Outstanding Technical Achievement Award}):} Co-designed and built an end-to-end RF/sensor and cloud analytics platform for data-driven agriculture; productized into Microsoft Azure and featured by Bill Gates (\textit{granted US Patent 11,327,476}).
+  \item \textbf{Neural Network Learnability \& Mentorship:} Investigated empirical generalization bounds governing network depth and minibatch dynamics (\texttt{arXiv:1806.00997}); mentored 4+ research interns across systems projects resulting in peer-reviewed publications.
+\end{itemize}
+
+% ===== EDUCATION =====
+\section*{Education}
+
+\roleheader{Carnegie Mellon University}{Aug.\ 2018 -- Jan.\ 2023}{Ph.D.\ in Electrical \& Computer Engineering (CyLab Security \& Privacy Institute)}{Pittsburgh, PA}
+\begin{itemize}
+  \item \textbf{Thesis:} \textit{Practical Network Layer Machine Learning for IoT Security} \;\textbar\; \textbf{Advisors:} Prof.\ Vyas Sekar \& Prof.\ Anthony Rowe \;\textbar\; \textbf{Honors:} CIT Dean's Fellowship
+\end{itemize}
+
+\roleheader{International Institute of Information Technology (IIIT)}{July 2011 -- July 2016}{B.Tech and M.S.\ by Research in Computer Science}{Hyderabad, India}
+\begin{itemize}
+  \item \textbf{Honors:} Dean's List for Academic and Research Excellence \;\textbar\; \textbf{Thesis:} \textit{Automated Analysis of Broadcast Sports Videos}
+\end{itemize}
+
+% ===== TECHNICAL EXPERTISE =====
+\section*{Technical Expertise}
+\begin{tabularx}{\textwidth}{@{}p{2.1in} >{\RaggedRight\arraybackslash}X@{}}
+  \textbf{LLM Serving \& Distributed Systems:} & Disaggregated Serving (Prefill/Decode), KV-Cache Optimization, Model Parallelism (TP/PP/EP), Collective Communication (\texttt{AllReduce}/\texttt{AllGather}/\texttt{AllToAll}, ICI/DCN), Distributed Scheduling, Active Cloud Network Verification \\[3pt]
+  \textbf{Frameworks, Compilers \& Languages:} & JAX, XLA / HLO, PyTorch, C++, Python, CUDA, SQL, Bash \\[3pt]
+  \textbf{Accelerators \& Cloud Infrastructure:} & Google Cloud TPU (v4/v5p/v7 Ironwood), NVIDIA GPU Clusters, Google Distributed Cloud (GDC), AWS (Glue, EMR, VPC), Apache Spark, Kubernetes, Ray \\
+\end{tabularx}
+
+\newpage
+
+% ===== PAGE 2: PATENTS & HONORS =====
+\section*{Granted US Patents \& Honors}
+\begin{itemize}
+  \item \textbf{\href{https://patents.google.com/patent/US11327476B2/en}{US Patent 11,327,476} (Granted 2022):} \textit{Sensor Fall-Curve Identification} --- Time-of-flight and RF signal fall-curve analytics for fault isolation in large-scale IoT deployments (productized in Microsoft Azure FarmBeats).
+  \item \textbf{\href{https://patents.google.com/patent/US10942767B2/en}{US Patent 10,942,767} (Granted 2021):} \textit{Deep Neural Network Workload Scheduling} --- Distributed scheduling architecture for optimizing deep learning inference workloads across heterogeneous edge and cloud compute under resource constraints.
+  \item \textbf{Google Cloud Tech Impact Award (2026):} Recognized for TPU v7 (Ironwood) collective communication microbenchmarking, multi-slice scaling analyses, and Day-1 open-weight frontier LLM enablement.
+  \item \textbf{Microsoft Outstanding Technical Achievement Award (2018):} Awarded for co-designing and engineering FarmBeats, transitioning research into a commercial Microsoft Azure product.
+  \item \textbf{Academic Fellowships \& Honors:} CIT Dean's Doctoral Fellowship, Carnegie Mellon University (2018); Dean's List for Academic and Research Excellence, IIIT Hyderabad.
+  \item \textbf{Executive \& Media Recognition:} Research featured by \textbf{Bill Gates} (\textit{GatesNotes}), \textbf{Microsoft CEO Satya Nadella} (\textit{Keynote Address}), \textit{Der Spiegel}, \textit{The Washington Post}, \textit{The Register}, and \textit{The Hacker News}.
+\end{itemize}
+
+% ===== PUBLICATIONS =====
+\section*{Publications (660+ Citations \;$\cdot$\; h-index 13)}
+\textbf{Systems, Networking, Security \& Distributed ML}
+\begin{enumerate}[leftmargin=1.5em, itemsep=2.0pt, topsep=2pt, parsep=0pt]
+  \pubitem{ACM CoNEXT '22}{R.\ A.\ Sharma, I.\ Sabane, M.\ Apostolaki, A.\ Rowe, and V.\ Sekar}{Lumen: A Framework for Developing and Evaluating ML-Based IoT Network Anomaly Detection}{\textit{Proc.\ of ACM CoNEXT}, Rome, Italy, Dec.\ 2022. \href{https://doi.org/10.1145/3555050.3569129}{DOI}\\
+  \textit{\color{MutedInk}Impact:} Modular Ray-parallelized suite benchmarking 16 ML-based IDS algorithms across 15 public datasets; synthesized heuristics improve detection precision by 4--27\%.}
+
+  \pubitem{USENIX Security '22}{R.\ A.\ Sharma, E.\ Soltanaghaei, A.\ Rowe, and V.\ Sekar}{Lumos: Identifying and Localizing Diverse Hidden IoT Devices in an Unfamiliar Environment}{\textit{Proc.\ of the 31st USENIX Security Symposium}, Boston, MA, Aug.\ 2022. \href{https://www.usenix.org/conference/usenixsecurity22/presentation/sharma-rahul}{USENIX}\\
+  \textit{\color{MutedInk}Impact:} Mobile wireless sensing system combining 802.11 PHY/MAC fingerprinting and AR to identify hidden IoT devices with 95\% accuracy and 1.5m median error across 44 devices.}
+
+  \pubitem{USENIX Security '21}{S.-J.\ Moon, Y.\ Yin, R.\ A.\ Sharma, Y.\ Yuan, J.\ M.\ Spring, and V.\ Sekar}{Accurately Measuring Global Risk of Amplification Attacks using AmpMap}{\textit{Proc.\ of the 30th USENIX Security Symposium}, Aug.\ 2021. \href{https://www.usenix.org/conference/usenixsecurity21/presentation/moon}{USENIX}\\
+  \textit{\color{MutedInk}Impact:} Internet-wide active measurement and ML inference pipeline quantifying amplification DDoS attack surfaces across millions of endpoints.}
+
+  \pubitem{ACM SIGCOMM '20}{A.\ Manousis, R.\ A.\ Sharma, V.\ Sekar, and J.\ Sherry}{Contention-Aware Performance Prediction for Virtualized Network Functions}{\textit{Proc.\ of ACM SIGCOMM}, Aug.\ 2020. \href{https://doi.org/10.1145/3387514.3405868}{DOI}\\
+  \textit{\color{MutedInk}Impact:} Multivariable hardware contention modeling (LLC, memory bandwidth, packet I/O) for co-resident cloud NFs, cutting prediction error by 2--5$\times$ and improving cluster utilization by 6--14\%.}
+
+  \pubitem{ACM/IEEE IPSN '20}{R.\ A.\ Sharma, A.\ Dongare, J.\ Miller, N.\ Wilkerson, D.\ Cohen, V.\ Sekar, P.\ Dutta, and A.\ Rowe}{All that GLITTERs: Low-Power Spoof-Resilient Optical Markers for Augmented Reality}{\textit{Proc.\ of ACM/IEEE IPSN}, Apr.\ 2020. \href{https://doi.org/10.1109/IPSN48710.2020.00-27}{DOI}\\
+  \textit{\color{MutedInk}Impact:} Active BLE and modulated-LED optical anchors supporting 108 concurrent codes in $<$400ms latency with 0.34m median localization error over 30m range.}
+
+  \pubitem{ACM BuildSys '20}{E.\ Soltanaghaei, R.\ A.\ Sharma, Z.\ Wang, A.\ Chittilappilly, A.\ Luong, E.\ Giler, K.\ Hall, S.\ Elias, and A.\ Rowe}{Robust and Practical WiFi Human Sensing Using On-Device Learning with a Domain Adaptive Model}{\textit{Proc.\ of ACM BuildSys}, Nov.\ 2020.}
+
+  \pubitem{USENIX NSDI '19 Poster}{R.\ A.\ Sharma and R.\ Chandra}{DeepEdge: A Network Edge for Deep Learning Workloads}{\textit{USENIX NSDI Poster Session}, Boston, MA, Feb.\ 2019.\\
+  \textit{\color{MutedInk}Impact:} Distributed edge-cloud DNN inference scheduler optimizing multi-stream workloads under tight compute and bandwidth constraints (\textit{US Patent 10,942,767}).}
+
+  \pubitem{ACM COMPASS '19}{A.\ N.\ Swamy, A.\ Kumar, R.\ Patil, A.\ Jain, Z.\ Kapetanovic, R.\ A.\ Sharma, D.\ Vasisht, M.\ Swaminathan, R.\ Chandra, and A.\ Badam}{Low-Cost Aerial Imaging for Small Holder Farmers}{\textit{Proc.\ of ACM COMPASS}, Accra, Ghana, July 2019.}
+
+  \pubitem{ACM SenSys '18}{T.\ Chakraborty, A.\ U.\ Nambi, R.\ Chandra, R.\ A.\ Sharma, M.\ Swaminathan, Z.\ Kapetanovic, and J.\ Appavoo}{Fall-Curve: A Novel Primitive for IoT Fault Detection and Isolation}{\textit{Proc.\ of ACM SenSys}, Shenzhen, China, Nov.\ 2018. (\textit{US Patent 11,327,476})}
+
+  \pubitem{arXiv / MSR Tech Report '18}{R.\ A.\ Sharma, N.\ Goyal, M.\ Choudhury, and P.\ Netrapalli}{Learnability of Learned Neural Networks}{\textit{arXiv preprint \href{https://arxiv.org/abs/1806.00997}{arXiv:1806.00997}}, Microsoft Research, 2018.}
+\end{enumerate}
+
+\vspace{0.25em}
+\textbf{Computer Vision \& Video Understanding (Early Research)}
+\begin{enumerate}[leftmargin=1.5em, itemsep=1.7pt, topsep=2pt, parsep=0pt, start=11]
+  \pubitem{IEEE WACV '18}{R.\ A.\ Sharma, B.\ Bhat, V.\ Gandhi, and C.\ V.\ Jawahar}{Automated Top View Registration of Broadcast Football Videos}{\textit{IEEE Winter Conference on Applications of Computer Vision (WACV)}, Lake Tahoe, NV, Mar.\ 2018.}
+
+  \pubitem{Springer SIVP '17}{R.\ A.\ Sharma, V.\ Gandhi, V.\ Chari, and C.\ V.\ Jawahar}{Automatic Analysis of Broadcast Football Videos Using Contextual Priors}{\textit{Signal, Image and Video Processing}, Vol.\ 11, No.\ 1, pp.\ 171--178, 2017.}
+
+  \pubitem{ACM ICVGIP '16}{H.\ Saraogi, R.\ A.\ Sharma, and V.\ Kumar}{Event Recognition in Broadcast Soccer Videos}{\textit{Proc.\ of the 10th Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)}, Dec.\ 2016.}
+
+  \pubitem{IEEE ACPR '15}{R.\ A.\ Sharma, K.\ P.\ Sankar, and C.\ V.\ Jawahar}{Fine-Grain Annotation of Cricket Videos}{\textit{Proc.\ of the 3rd IAPR Asian Conference on Pattern Recognition (ACPR)}, Kuala Lumpur, Malaysia, Nov.\ 2015. (\textit{Featured in Satya Nadella Keynote \& The Washington Post})}
+\end{enumerate}
+
+% ===== SELECTED INVITED TALKS =====
+\section*{Selected Invited Talks \& Presentations}
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  \textbullet\;\textbf{USENIX Security Symposium (2022):} ``Lumos: Identifying and Localizing Diverse Hidden IoT Devices'' & \textit{\color{MutedInk}Boston, MA} \\[1.5pt]
+  \textbullet\;\textbf{CMU CyLab \& CONIX Annual Review (2022):} ``Lumen: ML-Based IoT Network Anomaly Detection'' & \textit{\color{MutedInk}Pittsburgh, PA} \\[1.5pt]
+  \textbullet\;\textbf{ACM/IEEE IPSN \& CPS-IoT Week (2020):} ``All that GLITTERs: Optical Markers for Augmented Reality'' & \textit{\color{MutedInk}Virtual} \\[1.5pt]
+  \textbullet\;\textbf{Microsoft Research TechFest (2018):} ``FarmBeats: AI, Edge \& IoT for Data-Driven Agriculture'' & \textit{\color{MutedInk}Redmond, WA} \\[1.5pt]
+  \textbullet\;\textbf{IEEE WACV (2018):} ``Automated Top-View Registration of Broadcast Sports Video'' & \textit{\color{MutedInk}Lake Tahoe, NV} \\
+\end{tabularx}
+
+\end{document}

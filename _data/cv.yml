@@ -8,7 +8,7 @@
     - name: Location
       value: Mountain View, CA
     - name: Website
-      value: rahul-anand.github.io
+      value: https://rahul-anand.github.io
 
 - title: Education
   type: time_table
@@ -33,50 +33,42 @@
       institution: Google Cloud, Mountain View, CA
       year: 2025 - Present
       description:
-        - "Gemini Serving & Runtime Optimization: Driving cross-stack inference performance for Gemini models across production GPU and TPU fleets, targeting XLA/runtime bottleneck elimination, KV-cache memory efficiency, and end-to-end TTFT/TPOT latency."
-        - "Sovereign Cloud Disaggregated Serving (GDC): Spearheaded the intra-node (4:4 prefill/decode split) disaggregated serving architecture for Gemini on bare-metal nodes in Google Distributed Cloud, overcoming strict air-gapped memory isolation and control-plane constraints."
-        - "TPU v7 (Ironwood) Architecture & Multi-Cube Scaling: Led the TPU v7 NPI microbenchmarking suite bridging internal Borg cluster infrastructure with Cloud XLA/JAX runtimes; executed multi-cube scaling analyses to model ICI/DCN interconnect limits."
-        - "Frontier AI Customer Enablement: Delivered collective communication (AllReduce/AllGather/AllToAll) microbenchmarks and public scaling recipes for the TPU v7 preview, anchoring multi-billion-dollar hardware evaluations with tier-1 frontier AI labs."
-        - "Day-1 3P Model Sim-Ship (Google Cloud Tech Impact Award, 2026): Architected automated continuous regression pipelines enforcing Borg-Cloud runtime parity and led XLA/kernel optimizations for open-weight frontier LLMs (Llama 3, DeepSeek) to land Day-1 hardware enablement."
+        - "Gemini Serving & Runtime Optimization: Driving cross-stack inference optimization for Gemini models across GPU and TPU fleets, targeting XLA/compiler runtime efficiency, KV-cache memory utilization, and end-to-end TTFT/TPOT latency."
+        - "Sovereign Cloud Disaggregated Serving (GDC): Designed prefill/decode disaggregated serving architectures for Gemini on Google Distributed Cloud, addressing strict air-gapped memory isolation and control-plane constraints."
+        - "TPU v7 (Ironwood) Architecture & Interconnect Scaling: Built collective communication microbenchmarks (AllReduce, AllGather, AllToAll) and multi-slice scaling analyses to characterize ICI/DCN interconnect behavior across large-scale topologies."
+        - "Day-1 Frontier Model Enablement (Google Cloud Tech Impact Award, 2026): Built automated performance regression pipelines and led XLA/JAX optimizations for open-weight frontier LLMs (Llama 3, DeepSeek) to land Day-1 hardware enablement."
     - title: Applied Scientist
       institution: AWS, Amazon, Palo Alto, CA
       year: 2023 - 2025
       description:
-        - "Hyperscale Spark Auto-Debugging (Amazon Q): Architected and launched a Generative AI root-cause analysis system for Apache Spark across AWS Glue, Amazon EMR, and internal compute fleets, slashing customer Mean Time to Resolution (MTTR) from days to minutes."
+        - "Hyperscale Spark Auto-Debugging (Amazon Q): Architected and launched a Generative AI root-cause analysis system for Apache Spark across AWS Glue, Amazon EMR, and internal compute fleets, reducing Mean Time to Resolution (MTTR) from days to minutes."
         - "Active Cloud Network Security Verification: Engineered a high-throughput active testing service for AWS network security, injecting synthetic live traffic to validate Network ACLs at scale and eliminating false-positive blindspots inherent to static simulation models."
         - "Production Control-Plane Diagnostics: Designed and shipped real-time failure classification and automated remediation pipelines directly into AWS Glue and EMR management consoles."
     - title: Research Intern
       institution: Microsoft Research, Redmond, WA
       year: 2020 - 2021
       description:
-        - Architected low-latency distributed protocols for edge-cloud deep learning inference offloading within the Networking Research Group, minimizing communication overhead and end-to-end latency under bandwidth-constrained networks.
+        - "Edge-Cloud DNN Offloading Protocols: Architected low-latency distributed transport and adaptive partitioning protocols for edge-cloud deep learning inference offloading, minimizing tail latency and communication overhead over bandwidth-constrained WAN links."
     - title: Research Fellow
-      institution: Microsoft Research, India, Bangalore, India
+      institution: Microsoft Research, Bangalore, India
       year: 2016 - 2018
       description:
-        - Co-designed and built FarmBeats, an end-to-end IoT and cloud analytics platform for data-driven agriculture; awarded Microsoft Outstanding Technical Achievement Award and productized into Microsoft Azure (US Patent US20200150640A).
-        - Pioneered DeepEdge, a novel edge-AI scheduling architecture optimizing deep learning workloads under severe compute and bandwidth constraints, enabling graceful performance degradation (US Patent US10942767B2; published at NSDI).
-        - Researched neural network learnability with theoretical researchers, analyzing empirical bounds on how data complexity, model depth, and minibatch dynamics govern generalization.
-        - Mentored 4+ research interns and junior engineers, driving collaborative systems research initiatives that resulted in multiple conference publications.
+        - "Edge-AI Workload Scheduling (DeepEdge): Pioneered a distributed edge-AI scheduling architecture optimizing multi-tenant deep learning pipelines under tight compute and bandwidth constraints (USENIX NSDI '19 Poster; granted US Patent 10,942,767)."
+        - "FarmBeats IoT Platform (Microsoft Outstanding Technical Achievement Award): Co-designed and built an end-to-end sensor and cloud analytics platform for data-driven agriculture; productized into Microsoft Azure and featured by Bill Gates (granted US Patent 11,327,476)."
+        - "Neural Network Learnability & Mentorship: Investigated empirical generalization bounds governing network depth and minibatch dynamics (arXiv:1806.00997); mentored 4+ research interns across systems projects resulting in peer-reviewed publications."
 
-- title: Technical Skills
+- title: Technical Expertise
   type: nested_list
   contents:
-    - title: Languages
+    - title: LLM Serving & Distributed Systems
       items:
-        - Python, C++, CUDA, SQL, Bash
-    - title: ML Frameworks & Compilers
+        - Disaggregated Serving (Prefill/Decode), KV-Cache Optimization, Model Parallelism (TP/PP/EP), Collective Communication (AllReduce/AllGather/AllToAll, ICI/DCN), Distributed Inference & Scheduling, Active Cloud Network Verification
+    - title: Frameworks, Compilers & Languages
       items:
-        - JAX, PyTorch, XLA, Triton, TensorRT / TensorRT-LLM, TensorFlow
-    - title: LLM Systems & Serving
+        - JAX, XLA / HLO, PyTorch, C++, Python, CUDA, SQL, Bash
+    - title: Accelerators & Cloud Infrastructure
       items:
-        - Disaggregated Serving, vLLM, Model Parallelism (Tensor/Pipeline/Expert), Distributed Training (FSDP, Megatron-LM), KV-Cache Optimization, Speculative Decoding, Quantization (FP8/INT4)
-    - title: Systems, Cloud & Hardware
-      items:
-        - Google Cloud TPU v7 (Ironwood), NVIDIA GPU Clusters, Google Distributed Cloud (GDC), AWS (Glue, EMR, EC2), Apache Spark, Kubernetes, Docker, Ray
-    - title: Core Domains
-      items:
-        - LLM Inference Acceleration, Multi-Cube Accelerator Scaling, Compiler-Hardware Co-design, Secure & Isolated AI Infrastructure (Sovereign Cloud / Network Security)
+        - Google Cloud TPU (v4/v5p/v7 Ironwood), NVIDIA GPU Clusters, Google Distributed Cloud (GDC), AWS (Glue, EMR, VPC), Apache Spark, Kubernetes, Ray
 
 - title: Honors and Awards
   type: time_table
@@ -87,7 +79,7 @@
     - year: 2018
       items:
         - Microsoft Outstanding Technical Achievement Award (FarmBeats)
-        - CIT Dean's Fellow, Carnegie Mellon University
+        - CIT Dean's Fellowship, Carnegie Mellon University
     - year: 2016
       items:
         - Dean's List for Academic and Research Excellence, IIIT Hyderabad
@@ -95,20 +87,20 @@
 - title: Patents
   type: list
   contents:
-    - "US Patent 10,942,767: Deep neural network workload scheduling"
-    - "US Patent 11,327,476 (US20200150640A1): Sensor fall-curve identification"
+    - "US Patent 11,327,476 (2022): Sensor Fall-Curve Identification"
+    - "US Patent 10,942,767 (2021): Deep Neural Network Workload Scheduling"
 
 - title: Selected Invited Talks
   type: time_table
   contents:
     - year: 2022
       items:
-        - "USENIX Security: 'Lumos: Identifying and Localizing Diverse Hidden IoT Devices' (Boston, MA)"
+        - "USENIX Security Symposium: 'Lumos: Identifying and Localizing Diverse Hidden IoT Devices' (Boston, MA)"
         - "CyLab & CONIX Annual Review: 'Lumen: ML-Based IoT Network Anomaly Detection' (CMU, Pittsburgh, PA)"
     - year: 2020
       items:
-        - "ACM IPSN / CPS-IoT Week: 'All that GLITTERs: Light Anchors for Augmented Reality'"
+        - "ACM/IEEE IPSN (CPS-IoT Week): 'All that GLITTERs: Low-Power Spoof-Resilient Optical Markers for AR' (Virtual)"
     - year: 2018
       items:
-        - "Microsoft Techfest: 'FarmBeats: AI, Edge & IoT for Agriculture' (Redmond, WA)"
+        - "Microsoft Research TechFest: 'FarmBeats: AI, Edge & IoT for Agriculture' (Redmond, WA)"
         - "IEEE WACV: 'Automated Top-View Registration of Broadcast Sports Video' (Lake Tahoe, NV)"

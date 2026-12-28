@@ -1,87 +1,78 @@
-<div class="row g-3">
+<div class="paper-grid">
   <!-- Lumos -->
-  <div class="col-md-6 mb-3">
-    <div class="card h-100 p-3 border" style="border-color: var(--global-divider-color) !important; background-color: var(--global-card-bg-color); border-radius: 6px;">
-      <div class="d-flex justify-content-between align-items-baseline mb-1">
-        <span style="font-size: 0.78rem; font-family: monospace; font-weight: 600; color: var(--global-theme-color);">USENIX Security '22</span>
-        <small class="text-muted" style="font-size: 0.75rem;">Wireless &amp; Security</small>
-      </div>
-      <h6 class="card-title font-weight-bold mb-1" style="font-size: 0.98rem;">
-        <a href="{{ '/assets/pdf/lumos22.pdf' | relative_url }}" target="_blank" style="color: inherit;">Lumos: Identifying and Localizing Diverse Hidden IoT Devices</a>
-      </h6>
-      <p class="card-text text-muted small mb-2">
-        Mobile system combining 802.11 PHY/MAC wireless fingerprinting and AR sensing to identify and localize hidden IoT devices to within 1.5m accuracy.
-      </p>
-      <div class="mt-auto" style="font-size: 0.8rem;">
-        <a href="{{ '/assets/pdf/lumos22.pdf' | relative_url }}" target="_blank" class="mr-3"><i class="fa-regular fa-file-pdf"></i> PDF</a>
-        <a href="https://github.com/rahul-anand/Lumos" target="_blank" class="mr-3"><i class="fa-brands fa-github"></i> Code</a>
-        <a href="{{ '/assets/pdf/sec22_slides-sharma_rahul.pdf' | relative_url }}" target="_blank"><i class="fa-solid fa-display"></i> Slides</a>
-      </div>
+  <article class="paper-card">
+    <div class="paper-card-top">
+      <span class="venue-pill">USENIX Security '22</span>
+      <span class="paper-domain">Wireless &amp; Security</span>
     </div>
-  </div>
-
-  <!-- SIGCOMM 2020 -->
-  <div class="col-md-6 mb-3">
-    <div class="card h-100 p-3 border" style="border-color: var(--global-divider-color) !important; background-color: var(--global-card-bg-color); border-radius: 6px;">
-      <div class="d-flex justify-content-between align-items-baseline mb-1">
-        <span style="font-size: 0.78rem; font-family: monospace; font-weight: 600; color: var(--global-theme-color);">ACM SIGCOMM '20</span>
-        <small class="text-muted" style="font-size: 0.75rem;">Cloud Infrastructure</small>
-      </div>
-      <h6 class="card-title font-weight-bold mb-1" style="font-size: 0.98rem;">
-        <a href="{{ '/assets/pdf/slomo20.pdf' | relative_url }}" target="_blank" style="color: inherit;">Contention-Aware Performance Prediction for Virtualized Network Functions</a>
-      </h6>
-      <p class="card-text text-muted small mb-2">
-        Low-level subsystem contention modeling (cache, memory bus, packet I/O) to predict throughput degradation and enforce QoS SLOs in multi-tenant cloud NFV.
-      </p>
-      <div class="mt-auto" style="font-size: 0.8rem;">
-        <a href="{{ '/assets/pdf/slomo20.pdf' | relative_url }}" target="_blank"><i class="fa-regular fa-file-pdf"></i> PDF</a>
-      </div>
+    <h3 class="paper-card-title">
+      <a href="{{ '/assets/pdf/lumos22.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Lumos: Identifying and Localizing Diverse Hidden IoT Devices</a>
+    </h3>
+    <p class="paper-card-desc">
+      Mobile sensing system combining 802.11 PHY/MAC wireless fingerprinting and AR to identify hidden IoT devices with 95% accuracy and 1.5m median error across 44 devices.
+    </p>
+    <div class="paper-card-links">
+      <a href="{{ '/assets/pdf/lumos22.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+      <a href="https://github.com/rahul-anand/Lumos" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+      <a href="{{ '/assets/pdf/sec22_slides-sharma_rahul.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-display"></i> Slides</a>
+      <a href="https://www.usenix.org/conference/usenixsecurity22/presentation/sharma-rahul" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> USENIX</a>
     </div>
-  </div>
-
-  <!-- DeepEdge -->
-  <div class="col-md-6 mb-3">
-    <div class="card h-100 p-3 border" style="border-color: var(--global-divider-color) !important; background-color: var(--global-card-bg-color); border-radius: 6px;">
-      <div class="d-flex justify-content-between align-items-baseline mb-1">
-        <span style="font-size: 0.78rem; font-family: monospace; font-weight: 600; color: var(--global-theme-color);">USENIX NSDI '19</span>
-        <small class="text-muted" style="font-size: 0.75rem;">Distributed ML · US Patent</small>
-      </div>
-      <h6 class="card-title font-weight-bold mb-1" style="font-size: 0.98rem;">
-        <a href="{{ '/assets/pdf/nsdi19.pdf' | relative_url }}" target="_blank" style="color: inherit;">DeepEdge: A Network Edge for Deep Learning Workloads</a>
-      </h6>
-      <p class="card-text text-muted small mb-2">
-        Distributed edge-cloud scheduling architecture optimizing multi-tenant DNN inference pipelines under tight compute and uplink bandwidth constraints.
-      </p>
-      <div class="mt-auto" style="font-size: 0.8rem;">
-        <a href="{{ '/assets/pdf/nsdi19.pdf' | relative_url }}" target="_blank" class="mr-3"><i class="fa-regular fa-file-pdf"></i> PDF</a>
-        <a href="https://patents.google.com/patent/US10942767B2/en" target="_blank"><i class="fa-solid fa-file-contract"></i> US10942767B2</a>
-      </div>
-    </div>
-  </div>
+  </article>
 
   <!-- Lumen -->
-  <div class="col-md-6 mb-3">
-    <div class="card h-100 p-3 border" style="border-color: var(--global-divider-color) !important; background-color: var(--global-card-bg-color); border-radius: 6px;">
-      <div class="d-flex justify-content-between align-items-baseline mb-1">
-        <span style="font-size: 0.78rem; font-family: monospace; font-weight: 600; color: var(--global-theme-color);">ACM CoNEXT '22</span>
-        <small class="text-muted" style="font-size: 0.75rem;">ML Systems Evaluation</small>
-      </div>
-      <h6 class="card-title font-weight-bold mb-1" style="font-size: 0.98rem;">
-        <a href="{{ '/assets/pdf/lumen22.pdf' | relative_url }}" target="_blank" style="color: inherit;">Lumen: Developing and Evaluating ML-Based Network Anomaly Detection</a>
-      </h6>
-      <p class="card-text text-muted small mb-2">
-        End-to-end benchmarking framework isolating temporal and topological domain shift in ML-driven network traffic anomaly detection across 100+ devices.
-      </p>
-      <div class="mt-auto" style="font-size: 0.8rem;">
-        <a href="{{ '/assets/pdf/lumen22.pdf' | relative_url }}" target="_blank" class="mr-3"><i class="fa-regular fa-file-pdf"></i> PDF</a>
-        <a href="https://github.com/rahul-anand/Lumen" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
-      </div>
+  <article class="paper-card">
+    <div class="paper-card-top">
+      <span class="venue-pill">ACM CoNEXT '22</span>
+      <span class="paper-domain">ML Systems Evaluation</span>
     </div>
-  </div>
-</div>
+    <h3 class="paper-card-title">
+      <a href="{{ '/assets/pdf/lumen22.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Lumen: Developing and Evaluating ML-Based IoT Network Anomaly Detection</a>
+    </h3>
+    <p class="paper-card-desc">
+      Modular Ray-parallelized framework benchmarking 16 ML-based IDS algorithms across 15 public datasets; synthesized heuristics improve detection precision by 4–27%.
+    </p>
+    <div class="paper-card-links">
+      <a href="{{ '/assets/pdf/lumen22.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+      <a href="https://github.com/rahul-anand/Lumen" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+      <a href="https://doi.org/10.1145/3555050.3569129" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+    </div>
+  </article>
 
-<div class="text-right mb-3">
-  <a href="{{ '/publications/' | relative_url }}" style="font-size: 0.88rem; font-weight: 500;">
-    Full publication list (15+ papers) &rarr;
-  </a>
+  <!-- SIGCOMM 2020 SLOMO -->
+  <article class="paper-card">
+    <div class="paper-card-top">
+      <span class="venue-pill">ACM SIGCOMM '20</span>
+      <span class="paper-domain">Cloud Systems</span>
+    </div>
+    <h3 class="paper-card-title">
+      <a href="{{ '/assets/pdf/slomo20.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Contention-Aware Performance Prediction for Virtualized Network Functions</a>
+    </h3>
+    <p class="paper-card-desc">
+      Multivariable hardware contention modeling (LLC, memory bandwidth, packet I/O) for co-resident cloud NFs, cutting prediction error by 2–5&times; and improving cluster utilization by 6–14%.
+    </p>
+    <div class="paper-card-links">
+      <a href="{{ '/assets/pdf/slomo20.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+      <a href="https://github.com/cmu-snap/SLOMO" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+      <a href="https://doi.org/10.1145/3387514.3405868" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+    </div>
+  </article>
+
+  <!-- GLITTER IPSN 2020 -->
+  <article class="paper-card">
+    <div class="paper-card-top">
+      <span class="venue-pill">ACM/IEEE IPSN '20</span>
+      <span class="paper-domain">Optical Sensing &amp; AR</span>
+    </div>
+    <h3 class="paper-card-title">
+      <a href="{{ '/assets/pdf/glitter20.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">All that GLITTERs: Low-Power Spoof-Resilient Optical Markers for AR</a>
+    </h3>
+    <p class="paper-card-desc">
+      Active BLE and modulated-LED optical anchors supporting 108 concurrent codes in &lt;400ms latency with 0.34m median localization error over 30m range on commodity phones.
+    </p>
+    <div class="paper-card-links">
+      <a href="{{ '/assets/pdf/glitter20.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+      <a href="{{ '/assets/pdf/ipsn_ppt.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-display"></i> Slides</a>
+      <a href="https://doi.org/10.1109/IPSN48710.2020.00-27" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> DOI</a>
+    </div>
+  </article>
 </div>
